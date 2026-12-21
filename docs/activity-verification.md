@@ -17,6 +17,13 @@ The owner string comparison illustrates binding only. It does not authenticate a
 
 A direct NADO interface and an Otomate-originated route can expose the same underlying venue execution. Route labels do not establish separate economic actions. The conceptual invariant is **one verified venue execution → one canonical economic identity → at most one eligible credit** under the approved policy.
 
-## Not public eligibility
+## Live eligibility on whenx.live
 
-Quests, token purchases and NADO history are not currently a promise of XP. Holding, minting or staking alone does not constitute verified activity. No historical action is made eligible simply by showing it in a preview. This showcase contains no reward signer, production policy thresholds or admission configuration.
+Verified NADO fills earn Lifetime XP. The rules, reviewed 21 December 2026:
+
+- Each fill is at least 10 USD, and a day counts from 25 USD of fills in that UTC day.
+- First trade +20 XP, active week +10, extra active day +5 (up to 4 per week), monthly bonus +20 for 5 active days.
+- Only trades after 26 November 2026, 13:17 UTC count, and only for the wallet that made them.
+- Verifying takes a free signature. Claiming takes one Ink transaction.
+
+The [live rules](https://whenx.live/quests) take precedence over this list. Holding or minting a Forecaster never earns XP. This showcase contains no reward signer or admission configuration, and its example always issues zero XP.

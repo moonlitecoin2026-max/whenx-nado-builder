@@ -1,6 +1,6 @@
 # Registered builder integration
 
-WHENX is requesting registration. No WHENX Builder ID or fee rate has been issued or assumed by this package. ID 900 is not treated as WHENX attribution; existing third-party attribution must remain intact.
+WHENX is requesting registration. The application has been submitted and is awaiting NADO's decision. No WHENX Builder ID or fee rate has been issued or assumed by this package. ID 900 is not treated as WHENX attribution; existing third-party attribution must remain intact.
 
 The official mechanism associates builder information with an order appendix. The builder field is 16 bits; the fee field is 10 bits in units of 0.1 basis points. Registration and the builder's permitted fee bounds are external prerequisites. See the [official integration guide](https://docs.nado.xyz/developer-resources/api/builder-integration).
 

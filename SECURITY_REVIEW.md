@@ -1,5 +1,7 @@
 # Publication privacy and demonstration review
 
+> **Update, 21 December 2026:** the repository is public and the Builder ID application has been submitted. Documentation, diagrams, demo page text and screenshots were refreshed to match the live product. Example code, tests and dependencies are unchanged. The text below is the original dated record.
+
 Review date: **19 November 2026**. Scope: every file in this independent candidate, its image metadata, dependencies and fresh Git history. This review does not certify the complete WHENX protocol or smart contracts.
 
 ## Reviewed controls

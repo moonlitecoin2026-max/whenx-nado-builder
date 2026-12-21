@@ -6,26 +6,36 @@
 
 ![Integration overview](assets/diagrams/cover.svg)
 
-WHENX is an onchain identity and activity protocol on **Ink**. Forecaster NFTs carry an evolving visual identity; eligible, verified activity contributes to wallet-linked Lifetime XP. The NADO integration connects public market discovery with a planned path from genuine executions to verifiable progression.
+WHENX is an onchain identity and activity protocol on **Ink**. Forecaster NFTs carry an evolving visual identity; eligible, verified activity contributes to wallet-linked Lifetime XP. The NADO integration connects live market discovery and real NADO trades with verifiable progression.
 
-**This is a focused developer showcase and Builder ID application package.** Public market reads are working. Order execution through WHENX, builder fees and production XP are not enabled. No NADO partnership, registration, endorsement, trading volume or user-growth claim is implied.
+**NADO activity already counts on WHENX.** Verified NADO fills earn Lifetime XP on [whenx.live](https://whenx.live/quests), and the public NADO terminal shows live markets. Trading itself still happens on NADO's own app: orders through WHENX and builder fees are off until a WHENX Builder ID is issued. No NADO partnership, registration, endorsement, trading volume or user-growth claim is implied.
 
-[Live product](https://whenx.live) · [NADO terminal](https://whenx.live/trade/nado) · [Architecture](docs/architecture.md) · [Developer examples](docs/demo.md) · [Application](application/NADO_BUILDER_APPLICATION.md)
+[Live product](https://whenx.live) · [NADO terminal](https://whenx.live/trade/nado) · [NADO quest](https://whenx.live/quests) · [Architecture](docs/architecture.md) · [Developer examples](docs/demo.md) · [Application](application/NADO_BUILDER_APPLICATION.md)
 
-## What is built
+## What is live
 
-| Area | Evidence-backed status, reviewed 19 November 2026 |
+| Area | Status, reviewed 21 December 2026 |
 |---|---|
 | NADO market terminal | **Live, read-only.** Market selection, public candles, depth and funding. |
-| Forecaster identities | **Deployed on Ink.** Original 5,000-identity collection and L1–L5 artwork commitments; private mint/reveal previously verified. |
-| Reveal automation | **Operational availability under review.** Earlier successful operation is not a promise of current service availability. |
-| Activity verification | **Implemented and tested.** Receipt/source/ownership checks and cross-route deduplication remain separate from eligibility. |
-| Wallet XP and Quests | **Development Preview.** Public verification service currently unavailable; Mainnet crediting and spending disabled. |
-| Higher-level progression | **Gated.** Original identity/rarity persist through the approved Fusion mechanics; higher XP policies require approval. |
-| WHENX Builder ID | **Application prepared, not submitted.** No issued WHENX ID or approved fee rate is assumed. |
-| Order execution / builder fees | **Not activated.** No trading or financial calls in this repository. |
+| NADO activity quests | **Live.** Verified fills earn Lifetime XP. Free signature to verify, one Ink transaction to claim. |
+| Activity verification | **Live.** Each trade is checked against Ink before credit, and the same trade is never counted twice. |
+| Lifetime XP | **Live, recorded on Ink.** Belongs to the wallet and never resets. XP spending is not active. |
+| Forecaster identities | **Deployed on Ink.** 5,000 identities with L1–L5 forms. Public mint is not open; Fusion is not live. |
+| WHENX Builder ID | **Application submitted; awaiting NADO's decision.** No WHENX ID or approved fee rate is assumed. |
+| Order execution / builder fees | **Not activated.** No order submission in this repository. |
 
-See [status and limitations](docs/development-status.md) and [evidence scope](docs/evidence.md). Screenshots are actual interface captures, not fabricated trading activity.
+See [status and limitations](docs/development-status.md) and [evidence scope](docs/evidence.md). Screenshots are actual interface captures from 21 December 2026.
+
+## How NADO activity earns XP
+
+| Activity | XP | How often |
+|---|---|---|
+| First trade | +20 | Once per wallet |
+| Active week | +10 | Weekly, from Monday 00:00 UTC |
+| Extra active day | +5 | Up to 4 per week |
+| Monthly bonus | +20 | 5 active days in one month |
+
+A day is active when fills that UTC day add up to at least 25 USD, each fill at least 10 USD. Only trades after 26 November 2026, 13:17 UTC count. Lifetime XP is a record of activity, not a token. The [live rules](https://whenx.live/quests) always take precedence over this table.
 
 ## Why NADO
 
@@ -37,9 +47,9 @@ For NADO, the proposal is an additional ecosystem entry point and an inspectable
 
 ![Integration architecture](assets/diagrams/architecture.svg)
 
-**Live today:** public NADO data → read-only WHENX terminal.  
-**Implemented privately:** evidence validation → canonical economic identity → duplicate prevention.  
-**Gated / planned:** eligible order submission with an assigned Builder ID → approved XP credit → higher Forecaster progression.
+**Live today:** public NADO data → read-only WHENX terminal. NADO fills made on nado.xyz → evidence validation → duplicate prevention → Lifetime XP on Ink.
+**Needs a Builder ID:** user-approved orders from the WHENX terminal with registered attribution.
+**Not live yet:** Fusion, XP spending and public mint.
 
 Market observations are not executed trades. An indexer record alone is not an authenticated fill. A verified fill is not automatically an eligible XP credit. [Read the verification boundaries →](docs/activity-verification.md)
 
@@ -51,19 +61,19 @@ The same underlying NADO execution may be visible through more than one interfac
 
 ## Real product, clearly labelled
 
-| NADO market terminal — live public reads | Forecaster collection — published artwork preview |
+| NADO market terminal: live public reads | NADO quest: live rules and rewards |
 |---|---|
-| ![Actual NADO terminal](assets/screenshots/terminal-preview.jpg) | ![Actual Forecaster collection](assets/screenshots/forecaster-preview.jpg) |
+| ![WHENX NADO terminal](assets/screenshots/terminal-preview.jpg) | ![NADO quest with its rules](assets/screenshots/activity-preview.png) |
 
-| Dashboard — disconnected public view | Quests — Development Preview, service unavailable |
+| Earn XP | Profile, no wallet connected |
 |---|---|
-| ![Actual Dashboard](assets/screenshots/dashboard-preview.jpg) | ![Actual Quests preview](assets/screenshots/quests-preview.jpg) |
+| ![Earn XP page](assets/screenshots/quests-preview.jpg) | ![Profile page](assets/screenshots/dashboard-preview.jpg) |
 
-| Activity — Development Preview, no loaded personal history | Mobile — actual public interface |
+| Forecaster, example identity | Mobile |
 |---|---|
-| ![Actual activity preview](assets/screenshots/activity-preview.png) | ![Actual mobile interface](assets/screenshots/mobile-preview.jpg) |
+| ![Forecaster collection](assets/screenshots/forecaster-preview.jpg) | <img src="assets/screenshots/mobile-preview.jpg" width="300" alt="Earn XP on mobile"> |
 
-Captures are dated and scoped in [the screenshot register](docs/screenshots.md). No personal account is connected. Collection examples are not represented as a user's owned NFT. Market prices are observations at capture time, not current quotes or a demonstration of execution.
+Captures are dated and scoped in [the screenshot register](docs/screenshots.md). No personal account is connected. The Forecaster shown is an example, not anyone's NFT. Market prices are observations at capture time, not current quotes.
 
 ## Run the public examples
 
@@ -87,9 +97,9 @@ Examples are independent demonstration code. They do not contain a production ve
 
 We would like NADO to evaluate WHENX for a registered Builder ID and confirm the current integration requirements, permitted attribution, fee bounds, quote/custody conventions and registration process. We will not borrow another interface's attribution or invent a fee rate.
 
-[Builder integration proposal](docs/builder-integration.md) · [Application package](application/NADO_BUILDER_APPLICATION.md) · [Draft outreach](application/NADO_OUTREACH_MESSAGE.md)
+[Builder integration proposal](docs/builder-integration.md) · [Application package](application/NADO_BUILDER_APPLICATION.md) · [Short introduction](application/NADO_OUTREACH_MESSAGE.md)
 
-The application is prepared, not submitted. Registration and any financial activation require separate confirmation.
+The application has been submitted and is awaiting NADO's decision. Any financial activation will follow only after registration and a separate review.
 
 ## Developer documentation
 
@@ -102,6 +112,6 @@ The application is prepared, not submitted. Registration and any financial activ
 
 ## Contact and licensing
 
-Approved public project destination: **[whenx.live](https://whenx.live)**. No personal contact or unapproved social profile is included. Project communication details can be supplied through the official application process after approval.
+Website: **[whenx.live](https://whenx.live)** · X: [@WhenXInk](https://x.com/WhenXInk) · Telegram: [t.me/whenxprotocol](https://t.me/whenxprotocol)
 
 New demonstration code is MIT licensed. WHENX names, logos, original NFT artwork and product screenshots are excluded from that code licence; their inclusion does not grant a right to reuse or mint the collection. See [LICENSE](LICENSE) and [asset rights](assets/LICENSE.md).
